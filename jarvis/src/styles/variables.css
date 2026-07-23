@@ -1,0 +1,48 @@
+:root {
+  /* Cores Principais - JARVIS Theme (Dark por padrão) */
+  --color-primary: #00f3ff;
+  --color-primary-glow: rgba(0, 243, 255, 0.4);
+  --color-secondary: #0a84ff;
+  
+  --color-background: #030816;
+  --color-surface: rgba(10, 20, 40, 0.6);
+  --color-surface-hover: rgba(10, 20, 40, 0.8);
+  
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #8ca2c0;
+  
+  --color-danger: #ff3366;
+  --color-success: #00ff88;
+  --color-warning: #ffcc00;
+
+  /* Glassmorphism */
+  --glass-border: 1px solid rgba(0, 243, 255, 0.15);
+  --glass-border-highlight: 1px solid rgba(0, 243, 255, 0.4);
+  --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  --glass-backdrop-filter: blur(12px) saturate(150%);
+  
+  /* Fontes */
+  --font-primary: 'Inter', sans-serif;
+  --font-display: 'Orbitron', sans-serif;
+  
+  /* Bordas & Espaçamentos */
+  --border-radius: 12px;
+  --transition-speed: 0.3s;
+}
+
+[data-theme="light"] {
+  --color-primary: #007aff;
+  --color-primary-glow: rgba(0, 122, 255, 0.3);
+  --color-secondary: #5856d6;
+  
+  --color-background: #f0f4f8;
+  --color-surface: rgba(255, 255, 255, 0.7);
+  --color-surface-hover: rgba(255, 255, 255, 0.9);
+  
+  --color-text-primary: #1c1c1e;
+  --color-text-secondary: #636366;
+  
+  --glass-border: 1px solid rgba(0, 122, 255, 0.1);
+  --glass-border-highlight: 1px solid rgba(0, 122, 255, 0.3);
+  --glass-shadow: 0 4px 16px 0 rgba(0, 0, 0, 0.05);
+}
